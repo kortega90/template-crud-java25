@@ -1,0 +1,2 @@
+-- Base migration intentionally empty.
+-- Add project-specific tables in new migrations when creating a service from this template.
